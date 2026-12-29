@@ -21,7 +21,7 @@ python cookbooks/lead_enrichment_agent.py
 ## API Keys and Prepaid Stripe Credit Packs
 
 1. Create a free account and generate an API key (`sk_sift_...`) at [peoplesearch.im/developers](https://peoplesearch.im/developers) (10 free credits included; preview search also works keyless).
-2. Top up anytime with one-time prepaid Stripe credit packs at [peoplesearch.im/pricing](https://peoplesearch.im/pricing) (credits never expire, zero seat fees, no required subscription):
+2. Top up anytime with one-time prepaid Stripe credit packs at [peoplesearch.im/pricing](https://peoplesearch.im/pricing) (credits are valid for 12 months from purchase, zero seat fees, no required subscription):
 
 | Pack | Price (One-Time) | Credits | Cost / Credit | Typical Output |
 | :--- | :--- | :--- | :--- | :--- |
